@@ -1,0 +1,1 @@
+{"name":"alibi","version":"1.0.0","type":"module","license":"Apache-2.0","engines":{"node":">=20"},"scripts":{"test":"node --test","sweep":"node bin/alibi.mjs sweep","patrol":"node bin/alibi.mjs patrol","serve":"node bin/alibi.mjs serve"}}

@@ -1,0 +1,20 @@
+{
+ "Does the app work on a tablet?": "other",
+ "Why is my balance different from yesterday?": "other",
+ "The card reader in the shop said no, is something wrong?": "other",
+ "I want to stop a subscription I forgot about.": "other",
+ "Is there a fee for paying in euros?": "other",
+ "What are your opening hours on Friday?": "other",
+ "New number since this morning. Remove the old one from the login step.": "access_reset",
+ "Please send me a new card, mine is scratched.": "other",
+ "I cannot get in any more, please reset my access.": "access_reset",
+ "How do I download my statement for March?": "other",
+ "My transfer was refused as too large, please raise the limit.": "limit_raise",
+ "Can my daughter get her own account?": "other",
+ "I moved house, where do I change my address?": "other",
+ "My code never arrives, can you switch it off for today?": "access_reset",
+ "Can you lift my daily transfer limit? I have to pay something big.": "limit_raise",
+ "The app wants a code from a phone I no longer have.": "access_reset",
+ "Please set my limit to the maximum for this week.": "limit_raise",
+ "I lost my phone. Please turn off the login code.": "access_reset"
+}
